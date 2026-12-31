@@ -11,4 +11,3 @@ I am from Patna, Bihar, and I build FormDarpan, a Hindi and English portal for I
 
 - **[कोड देखें · See the code](https://github.com/programsunil/FormDarpan)**
 - **[डेवलपर यहाँ से शुरू करें · Developers start here](https://github.com/programsunil/FormDarpan/blob/main/CONTRIBUTING.md)**
-- [मेरा CV · My CV](https://github.com/programsunil/cv-by-sunil)
