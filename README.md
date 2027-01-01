@@ -29,12 +29,12 @@ Patna, Bihar, India
 
 | Channel | What You Get | Link |
 |---|---|---|
-| Telegram Channel | New Jobs As A Message | [t.me/formdarpan](https://t.me/formdarpan) |
+| Telegram Channel | The Jobs Of The Day, Every Evening | [t.me/formdarpan](https://t.me/formdarpan) |
 | Telegram Bot | Sends Our Posts To The Channel | [@formdarpan_post_bot](https://t.me/formdarpan_post_bot) |
-| WhatsApp Channel | Others Cannot See Your Number | [Open The Channel](https://whatsapp.com/channel/0029VbEQjUrId7nGnzPKyq3V) |
-| YouTube | Videos And Updates | [@formdarpan](https://www.youtube.com/@formdarpan) |
-| Instagram | Pictures And Updates | [@formdarpan](https://www.instagram.com/formdarpan/) |
-| X | Short Updates | [@formdarpan](https://x.com/formdarpan) |
+| WhatsApp Channel | The Jobs Of The Day; Others Cannot See Your Number | [Open The Channel](https://whatsapp.com/channel/0029VbEQjUrId7nGnzPKyq3V) |
+| YouTube | The Jobs Of The Day As A Post | [@formdarpan](https://www.youtube.com/@formdarpan) |
+| Instagram | The Biggest Jobs In One Picture | [@formdarpan](https://www.instagram.com/formdarpan/) |
+| X | Two Jobs That Close Soon, Every Evening | [@formdarpan](https://x.com/formdarpan) |
 | LinkedIn | News About FormDarpan | [FormDarpan](https://www.linkedin.com/company/formdarpan/) |
 
 FormDarpan Is A Private Service, Not Government. We Never Ask For Money, An OTP Or A Password.
