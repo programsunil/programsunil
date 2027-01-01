@@ -8,7 +8,7 @@
 
 Patna, Bihar, India
 
-[Telegram Channel](https://t.me/formdarpan) · [Telegram Bot](https://t.me/formdarpan_post_bot) · [WhatsApp Channel](https://whatsapp.com/channel/0029VbEQjUrId7nGnzPKyq3V) · [YouTube](https://www.youtube.com/@formdarpan) · [Instagram](https://www.instagram.com/formdarpan/) · [X](https://x.com/formdarpan) · [LinkedIn](https://www.linkedin.com/company/formdarpan/)
+[Telegram Channel](https://t.me/formdarpan) · [Telegram Bot](https://t.me/formdarpan_post_bot) · [WhatsApp Channel](https://whatsapp.com/channel/0029VbEQjUrId7nGnzPKyq3V) · [YouTube](https://www.youtube.com/@formdarpan) · [Instagram](https://www.instagram.com/formdarpan/) · [Facebook](https://www.facebook.com/profile.php?id=61598195678043) · [X](https://x.com/formdarpan) · [LinkedIn](https://www.linkedin.com/company/formdarpan/)
 
 </div>
 
@@ -34,6 +34,7 @@ Patna, Bihar, India
 | WhatsApp Channel | The Jobs Of The Day; Others Cannot See Your Number | [Open The Channel](https://whatsapp.com/channel/0029VbEQjUrId7nGnzPKyq3V) |
 | YouTube | The Jobs Of The Day As A Post | [@formdarpan](https://www.youtube.com/@formdarpan) |
 | Instagram | The Biggest Jobs In One Picture | [@formdarpan](https://www.instagram.com/formdarpan/) |
+| Facebook | The Jobs Of The Day With A Picture | [FormDarpan](https://www.facebook.com/profile.php?id=61598195678043) |
 | X | Two Jobs That Close Soon, Every Evening | [@formdarpan](https://x.com/formdarpan) |
 | LinkedIn | News About FormDarpan | [FormDarpan](https://www.linkedin.com/company/formdarpan/) |
 
